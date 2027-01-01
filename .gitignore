@@ -1,0 +1,10 @@
+# never commit these
+.env
+.env.*
+secured/
+*.orig
+*.patched-work
+uploads/
+node_modules/
+.DS_Store
+*.log
