@@ -9,7 +9,8 @@
   var BOOK = {
     "dusk-jump": "Dusk Jump",
     overclock: "Overclock",
-    "zanzo-rush": "Zanzo Rush"
+    "zanzo-rush": "Zanzo Rush",
+    "vector-stickman": "Vector in a Stickman"
   };
 
   function read() {
