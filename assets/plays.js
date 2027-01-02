@@ -8,7 +8,8 @@
   var KEY = "chuckvt.plays.v1";
   var BOOK = {
     "dusk-jump": "Dusk Jump",
-    overclock: "Overclock"
+    overclock: "Overclock",
+    "zanzo-rush": "Zanzo Rush"
   };
 
   function read() {
